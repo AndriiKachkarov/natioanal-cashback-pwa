@@ -8,10 +8,10 @@
   "theme_color": "#0f172a",
   "icons": [
     {
-      "src": "/favicon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "src": "/icons/cashback.png",
+      "sizes": "805x777",
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }
