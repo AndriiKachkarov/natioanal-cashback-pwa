@@ -2,16 +2,25 @@
   "name": "National Cashback Scanner",
   "short_name": "Cashback",
   "description": "Scan a barcode and verify cashback eligibility.",
+  "id": "/",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#f8fafc",
   "theme_color": "#0f172a",
   "icons": [
     {
-      "src": "/icons/cashback.png",
-      "sizes": "805x777",
+      "src": "/icons/pwa-192.png",
+      "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
+    },
+    {
+      "src": "/icons/pwa-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ]
 }

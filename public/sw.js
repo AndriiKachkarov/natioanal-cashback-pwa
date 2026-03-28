@@ -1,5 +1,12 @@
-const CACHE_NAME = 'national-cashback-v1'
-const APP_SHELL = ['/', '/index.html', '/manifest.webmanifest']
+const CACHE_NAME = 'national-cashback-v2'
+const APP_SHELL = [
+  '/',
+  '/index.html',
+  '/manifest.webmanifest',
+  '/icons/pwa-192.png',
+  '/icons/pwa-512.png',
+  '/icons/apple-touch-180.png',
+]
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(APP_SHELL)))
